@@ -18,8 +18,10 @@ const TAB_DATA: TabData[] = [
         <li>C++</li>
         <li>Python</li>
         <li>Nextjs</li>
+        <li>Laravel</li>
         <li>JavaScript</li>
-        <li>React</li>
+        <li>Git</li>
+        <li>Software Engineering</li>
       </ul>
     ),
   },
@@ -65,7 +67,7 @@ const AboutSection: React.FC = () => {
           <p className="text-base lg:text-lg">
             I am a full stack web developer with a passion for creating
             interactive and responsive web applications. I have experience
-            working with JavaScript, PHP, React, Node.js, MySQL, C++, Python, HTML,
+            working with JavaScript, PHP Laravel, React, Node.js, MySQL,ProgresSQL, C++, Python, HTML,
             CSS, and Git. I am a quick learner and I am always looking to expand
             my knowledge and skill set. I am a team player and I am excited to
             work with others to create amazing applications.
