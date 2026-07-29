@@ -15,7 +15,7 @@ const HeroSection = () => {
           transition={{ duration: 0.5 }}
           className="col-span-8 place-self-center text-center sm:text-left justify-self-start"
         >
-          <h1 className="text-white mb-4 text-4xl sm:text-5xl lg:text-8xl lg:leading-normal font-extrabold">
+          <h1 className="text-white mb-4 text-4xl sm:text-5xl lg:text-7xl lg:leading-normal font-extrabold">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-secondary-600">
               Hello, I&apos;m{" "}
             </span>
@@ -24,8 +24,8 @@ const HeroSection = () => {
               sequence={[
                 "Reaksmey Rin",
                 1000,
-                "Web Developer",
-                1000,
+                "Software Developer",
+                1100,
                 
               ]}
               wrapper="span"
@@ -34,7 +34,7 @@ const HeroSection = () => {
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            I&apos;m a website developer. I
+            I&apos;m a software developer. I
             build easy-to-use websites and apps for people to enjoy. I enjoy
             making ideas come to life with my skills.
           </p>
