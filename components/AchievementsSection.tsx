@@ -17,7 +17,7 @@ interface Achievement {
 const achievementsList: Achievement[] = [
   {
     metric: "Projects",
-    value: "4",
+    value: "9",
     postfix: "+",
   },
   // {
@@ -31,7 +31,7 @@ const achievementsList: Achievement[] = [
   },
   {
     metric: "Years",
-    value: "2",
+    value: "3",
   },
 ];
 
